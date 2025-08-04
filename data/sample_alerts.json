@@ -1,0 +1,10 @@
+[
+  {
+    "id": "a1b2",
+    "rule": "Brute Force Login Attempt",
+    "description": "Multiple failed SSH logins",
+    "timestamp": "2025-08-01T01:23:45Z",
+    "src_ip": "192.168.1.100",
+    "dst_ip": "10.0.0.1"
+  }
+]
